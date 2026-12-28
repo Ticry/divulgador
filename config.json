@@ -1,0 +1,21 @@
+{
+  "palavras": [
+    "fone bluetooth", "smartwatch", "carregador", "caixa de som", "capinha celular", "power bank",
+    "teclado", "mouse", "headset gamer", "suporte notebook", "pen drive",
+    "air fryer", "panela", "garrafa térmica", "potes herméticos", "utensílios cozinha", "cafeteira",
+    "organizador", "luminária", "jogo de cama", "toalha", "tapete", "cortina", "aspirador",
+    "tênis", "camiseta", "vestido", "moletom", "calça jeans", "pijama", "bolsa", "mochila", "relógio", "óculos de sol",
+    "maquiagem", "skincare", "perfume", "shampoo", "secador", "barbeador",
+    "parafusadeira", "ferramentas", "lanterna", "fita led", "jardim",
+    "brinquedo", "bebê", "material escolar", "livro", "jogo de tabuleiro",
+    "cachorro", "gato", "academia", "camping", "bicicleta", "acessórios carro", "capacete moto"
+  ],
+  "desconto_minimo": 20,
+  "nota_minima": 4.5,
+  "vendas_minimas": 50,
+  "comissao_minima": 5,
+  "ofertas_por_rodada": 2,
+  "mercado_livre_por_rodada": 1,
+  "dias_para_repetir": 7,
+  "ofertas_no_site": 60
+}
