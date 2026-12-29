@@ -72,7 +72,7 @@ function mostrar(loja){
 }
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===b));mostrar(b.dataset.loja)});
-fetch('ofertas.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{ofertas=j;mostrar('')})
+fetch('https://raw.githubusercontent.com/Ticry/divulgador/main/docs/ofertas.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{ofertas=j;mostrar('')})
 .catch(()=>avisar('Não foi possível carregar as ofertas. Atualize a página.'));
 </script>
 </body>
