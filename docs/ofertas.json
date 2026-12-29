@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "shopee:23493401178",
+  "loja": "Shopee",
+  "titulo": "Kit 3 em1 Bico Esguicho De Alta Pressão Para Torneira Mangueira Lavagem De Carros Moto Rega Jardim",
+  "preco": 16.99,
+  "desconto": 51,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/7Kzgi06LR0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mtjlhwainxmq17",
+  "quando": "2026-12-28T23:07-03:00"
+ },
+ {
+  "id": "shopee:22194953505",
+  "loja": "Shopee",
+  "titulo": "Fita LED RGB Colorida 12V 300Leds 5m 10m 15m para Teto Painel de TV Vitrine Decoração Interna com Fonte",
+  "preco": 32.9,
+  "desconto": 51,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/BWWApC6ug",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mvd6wlqk3gu9f0",
+  "quando": "2026-12-28T23:07-03:00"
+ }
+]
