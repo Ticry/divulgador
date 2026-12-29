@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "divulgador"
           git config user.email "divulgador@users.noreply.github.com"
-          for f in enviados.json docs/ofertas.json; do [ -f "$f" ] && git add "$f"; done
+          for f in enviados.json fila.json docs/ofertas.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "Atualiza ofertas"
           git pull --rebase
