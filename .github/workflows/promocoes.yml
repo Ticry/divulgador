@@ -1,0 +1,37 @@
+name: Enviar promoções
+
+on:
+  schedule:
+    # Das 8h07 às 22h37 no horário de Brasília, a cada 30 minutos (o GitHub usa UTC)
+    - cron: "7,37 11-23,0-1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: promocoes
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar e publicar
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+        run: python3 bot.py
+      - name: Salvar o que já foi enviado
+        if: always()
+        run: |
+          git config user.name "divulgador"
+          git config user.email "divulgador@users.noreply.github.com"
+          for f in enviados.json docs/ofertas.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Atualiza ofertas"
+          git pull --rebase
+          git push
