@@ -237,6 +237,12 @@ def main():
     enviados = {k: v for k, v in ler_json(ENVIADOS, {}).items()
                 if k.startswith("ml:") or agora - v < validade}
 
+    # O GitHub pula horários; o agendamento chama a cada 10 min e aqui se mantém o ritmo.
+    intervalo = float(os.environ.get("INTERVALO_MIN") or 0) * 60
+    if enviados and agora - max(enviados.values()) < intervalo:
+        print("Ainda não deu o intervalo desde o último envio.")
+        return
+
     total = cfg["ofertas_por_rodada"]
     ofertas = ofertas_ml(enviados, min(total, cfg["mercado_livre_por_rodada"]))
     if len(ofertas) < total:
