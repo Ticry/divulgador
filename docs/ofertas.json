@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22899200257",
+  "loja": "Shopee",
+  "titulo": "Picador De Alimentos COM ALÇA 110V/220V Moedor De Carne Elétrica Processador Cozinha Casa 2/3L",
+  "preco": 69.98,
+  "desconto": 41,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/4VfWMCZ6uX",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mn0d64jl6v44da",
+  "quando": "2026-12-29T14:30-03:00"
+ },
+ {
+  "id": "shopee:22698677025",
+  "loja": "Shopee",
+  "titulo": "Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade Reforçado com 4 Rodas Portátil e Compacto",
+  "preco": 79.99,
+  "desconto": 46,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/70MqK86yUH",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhg7txeyy7erfb",
+  "quando": "2026-12-29T14:30-03:00"
+ },
+ {
   "id": "shopee:23099195917",
   "loja": "Shopee",
   "titulo": "KIT ESSÊNCIAS 20ML + UMIDIFICADOR MINI EGG 200ML - SILENCIOSO - HIDROSSOLÚVEL PERFUME QUALQUER AMBIENTE",
@@ -174,17 +196,6 @@
   "link": "https://s.shopee.com.br/7AgGWNuQCZ",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-mwjnuda3lmh8b6",
   "quando": "2026-12-29T08:48-03:00"
- },
- {
-  "id": "shopee:22698677025",
-  "loja": "Shopee",
-  "titulo": "Varal De Chão 3 Andares Roupa Calcinha Dobrável Grade Reforçado com 4 Rodas Portátil e Compacto",
-  "preco": 79.99,
-  "desconto": 46,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/70MqK86yUH",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhg7txeyy7erfb",
-  "quando": "2026-12-28T23:18-03:00"
  },
  {
   "id": "shopee:22995388492",
