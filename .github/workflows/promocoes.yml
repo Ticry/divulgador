@@ -2,8 +2,9 @@ name: Enviar promoções
 
 on:
   schedule:
-    # Das 8h07 às 22h37 no horário de Brasília, a cada 30 minutos (o GitHub usa UTC)
-    - cron: "7,37 11-23,0-1 * * *"
+    # Das 8h às 23h no horário de Brasília (o GitHub usa UTC). Chama a cada 10 minutos
+    # porque o GitHub pula horários; o bot.py só publica se já deu o intervalo.
+    - cron: "3,13,23,33,43,53 11-23,0-1 * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,6 +25,7 @@ jobs:
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+          INTERVALO_MIN: ${{ github.event_name == 'schedule' && '27' || '0' }}
         run: python3 bot.py
       - name: Salvar o que já foi enviado
         if: always()
