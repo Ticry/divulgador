@@ -23,6 +23,7 @@ PASTA = Path(__file__).resolve().parent
 ENVIADOS = PASTA / "enviados.json"
 SITE = PASTA / "docs" / "ofertas.json"
 LISTA_ML = PASTA / "mercado_livre.csv"
+FILA = PASTA / "fila.json"  # produtos dos vídeos, à espera de sair no canal
 FUSO = ZoneInfo("America/Sao_Paulo")
 SHOPEE_URL = os.environ.get("SHOPEE_URL", "https://open-api.affiliate.shopee.com.br/graphql")
 TELEGRAM_URL = os.environ.get("TELEGRAM_URL", "https://api.telegram.org")
@@ -238,6 +239,8 @@ def main():
 
     total = cfg["ofertas_por_rodada"]
     ofertas = ofertas_ml(enviados, min(total, cfg["mercado_livre_por_rodada"]))
+    if len(ofertas) < total:
+        ofertas += [o for o in ler_json(FILA, []) if o["id"] not in enviados][:1]
     falhas = 0
     if len(ofertas) < total:
         try:
@@ -268,6 +271,9 @@ def main():
         site = [o] + [s for s in site if s["id"] != o["id"]]
         gravar_json(ENVIADOS, enviados)
         gravar_json(SITE, site[:cfg["ofertas_no_site"]])
+
+    if not teste and FILA.exists():
+        gravar_json(FILA, [o for o in ler_json(FILA, []) if o["id"] not in enviados])
 
     if falhas:
         sys.exit(1)  # deixa a rodada vermelha no GitHub para você perceber
