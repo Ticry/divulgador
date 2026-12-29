@@ -26,6 +26,8 @@ LISTA_ML = PASTA / "mercado_livre.csv"
 FUSO = ZoneInfo("America/Sao_Paulo")
 SHOPEE_URL = os.environ.get("SHOPEE_URL", "https://open-api.affiliate.shopee.com.br/graphql")
 TELEGRAM_URL = os.environ.get("TELEGRAM_URL", "https://api.telegram.org")
+TENTATIVAS = 6
+PAUSA = float(os.environ.get("PAUSA", "3"))
 
 CONSULTA = """query($keyword: String, $sortType: Int, $page: Int, $limit: Int) {
   productOfferV2(keyword: $keyword, sortType: $sortType, page: $page, limit: $limit) {
@@ -85,14 +87,26 @@ def buscar_shopee(palavra, pagina=1):
         # sortType 2 = mais vendidos
         "variables": {"keyword": palavra, "sortType": 2, "page": pagina, "limit": 50},
     })
-    momento = int(time.time())
-    resposta = postar_json(SHOPEE_URL, corpo.encode(), {
-        "Authorization": f"SHA256 Credential={app_id}, Timestamp={momento}, "
-                         f"Signature={assinatura(app_id, senha, momento, corpo)}"
-    })
-    if resposta.get("errors"):
-        raise RuntimeError(f"A Shopee recusou a busca: {resposta['errors'][0].get('message')}")
-    return resposta["data"]["productOfferV2"]["nodes"] or []
+    # A Shopee falha ao acaso com "[10000] System Error"; repetir costuma resolver.
+    for tentativa in range(TENTATIVAS):
+        if tentativa:
+            time.sleep(PAUSA)
+        momento = int(time.time())
+        try:
+            resposta = postar_json(SHOPEE_URL, corpo.encode(), {
+                "Authorization": f"SHA256 Credential={app_id}, Timestamp={momento}, "
+                                 f"Signature={assinatura(app_id, senha, momento, corpo)}"
+            })
+        except OSError as erro:
+            motivo = f"sem resposta ({erro})"
+            continue
+        if not resposta.get("errors"):
+            return resposta["data"]["productOfferV2"]["nodes"] or []
+        motivo = str(resposta["errors"][0].get("message"))
+        if "10000" not in motivo and "10030" not in motivo:
+            raise RuntimeError(f"A Shopee recusou a busca: {motivo}")
+    print(f"Busca '{palavra}' falhou {TENTATIVAS} vezes: {motivo}")
+    return None
 
 
 def passa_no_filtro(p, cfg):
@@ -109,11 +123,17 @@ def passa_no_filtro(p, cfg):
 def ofertas_shopee(cfg, enviados, quantidade):
     """Pega no máximo uma oferta por palavra, para a rodada sair variada."""
     escolhidas = {}
+    respondeu, sem_resposta = False, 0
     palavras = random.sample(cfg["palavras"], len(cfg["palavras"]))
     for palavra in palavras[:10]:
         if len(escolhidas) >= quantidade:
             break
-        boas = [p for p in buscar_shopee(palavra, random.randint(1, 3))
+        produtos = buscar_shopee(palavra, random.randint(1, 3))
+        if produtos is None:
+            sem_resposta += 1
+            continue
+        respondeu = True
+        boas = [p for p in produtos
                 if passa_no_filtro(p, cfg)
                 and f"shopee:{p.get('itemId')}" not in enviados
                 and f"shopee:{p.get('itemId')}" not in escolhidas]
@@ -127,6 +147,8 @@ def ofertas_shopee(cfg, enviados, quantidade):
             "desconto": int(numero(p["priceDiscountRate"])),
             "cupom": "", "link": p["offerLink"], "imagem": p.get("imageUrl") or "",
         }
+    if sem_resposta and not respondeu:
+        raise RuntimeError("a API da Shopee está fora do ar; a próxima rodada tenta de novo")
     return list(escolhidas.values())
 
 
