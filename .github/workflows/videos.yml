@@ -6,11 +6,17 @@ on:
       modelo:
         description: "Modelo dos vídeos"
         type: choice
-        options: [novos, classicos]
+        options: [novos, carrinho, classicos]
         default: novos
       quantos:
         description: "Quantos vídeos (só no classicos)"
         default: "10"
+      juntar:
+        description: "Só para refazer: versão anterior, como videos-2"
+        default: ""
+      editar:
+        description: "Só para refazer: número da mensagem fixada a corrigir"
+        default: ""
 
 permissions:
   contents: write
@@ -28,6 +34,12 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-pil python3-numpy
           curl -fsSL -o Poppins-ExtraBold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-ExtraBold.ttf
+      - name: Buscar a lista anterior
+        if: inputs.juntar != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.juntar }}
+        run: gh release download "$TAG" -p produtos.json -D anterior
       - name: Criar vídeos
         env:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
@@ -50,8 +62,9 @@ jobs:
           git pull --rebase
           git push
       - name: Fixar a lista no canal
-        if: inputs.modelo == 'novos'
+        if: inputs.modelo != 'classicos'
         env:
+          EDITAR: ${{ inputs.editar }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
         run: /usr/bin/python3 modelos.py --avisar
