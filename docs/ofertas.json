@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:18998115361",
+  "loja": "Shopee",
+  "titulo": "12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos",
+  "preco": 15.54,
+  "desconto": 34,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/60ULoSKNwg",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gg-mpp6plwhefprbb",
+  "quando": "2026-12-30T15:37-03:00"
+ },
+ {
+  "id": "shopee:58201396106",
+  "loja": "Shopee",
+  "titulo": "Kit 5 com Pijamas em Poliéster Estampado Infantil Baby Dool Roupa de Dormir Conforto para as Meninas",
+  "preco": 40.19,
+  "desconto": 43,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/4B2hd54svu",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpix8b6921za8",
+  "quando": "2026-12-30T15:37-03:00"
+ },
+ {
   "id": "shopee:22198885114",
   "loja": "Shopee",
   "titulo": "Suporte de cozinha Prateleira Com Rack De Pano  Gancho Organizador Sem Furo Com Adesivo Box ES",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/70Mr1zLq4R",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-muhvl49rf4lcd0",
   "quando": "2026-12-29T09:56-03:00"
- },
- {
-  "id": "shopee:23793480878",
-  "loja": "Shopee",
-  "titulo": "Prateleira Estante Armario Organizador multiuso Para Quarto Cozinha Sapateira Organizadora Livros",
-  "preco": 40.49,
-  "desconto": 49,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5LEcL1MzFs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mwsovu7pzcoza4",
-  "quando": "2026-12-29T09:56-03:00"
- },
- {
-  "id": "shopee:54654681407",
-  "loja": "Shopee",
-  "titulo": " Óculos de Sol Ovais de Corte Retro Hip-Hop Y2K - Design sem Aro",
-  "preco": 16.69,
-  "desconto": 36,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/8poV8e59SQ",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82611-mkjpua9k969xa4",
-  "quando": "2026-12-29T08:48-03:00"
  }
 ]
