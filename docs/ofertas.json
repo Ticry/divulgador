@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:46619030122",
+  "loja": "Shopee",
+  "titulo": "H'MASTON SN01 Fone Gamer Bluetooth Fone Gamer Com Microfone Headset Gamer Sem Fio Fone De Ouvido Headset Bateria 18h",
+  "preco": 68.99,
+  "desconto": 54,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/2VuTv37NVK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mwgjru8k0yrld3",
+  "quando": "2026-12-30T19:45-03:00"
+ },
+ {
+  "id": "shopee:20597688217",
+  "loja": "Shopee",
+  "titulo": "CABO PARA IOS USB-C LIGHTNING DE CARREGAMENTO RÁPIDO DADOS DE 1M OU 2M PARA IOS 1 OU 2 UNIDADES",
+  "preco": 21.39,
+  "desconto": 62,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/7pw0GqVc1v",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mxb470qnzbi936",
+  "quando": "2026-12-30T19:45-03:00"
+ },
+ {
   "id": "shopee:22198813710",
   "loja": "Shopee",
   "titulo": "Kit Parafusadeira Elétrica/Furadeira 48 Peças À Bateria Sem Fio Carregador Usb Portátil Leve",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/4LM6aBxkSu",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mse5x6xiql8lc1",
   "quando": "2026-12-29T20:53-03:00"
- },
- {
-  "id": "shopee:58201843927",
-  "loja": "Shopee",
-  "titulo": "Suporte Cabide com Ganchos Encaixe Porta Pendura Roupas",
-  "preco": 13.88,
-  "desconto": 77,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/8VBfVa3e2P",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-ms6eg0w893wne9",
-  "quando": "2026-12-29T20:20-03:00"
- },
- {
-  "id": "shopee:51758904916",
-  "loja": "Shopee",
-  "titulo": "Vestido Feminino Nina Gola Alta Assimétrico Vazado e Fenda sem Bojo com Forro Duplo",
-  "preco": 32.99,
-  "desconto": 53,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7Kzi7QqUGw",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mn9wbn308ao1e6",
-  "quando": "2026-12-29T20:20-03:00"
  }
 ]
