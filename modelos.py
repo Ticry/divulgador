@@ -4,6 +4,7 @@
   python modelos.py --avisar   publica e fixa no canal a lista dos produtos
 """
 import html
+import os
 import random
 import re
 import subprocess
@@ -37,8 +38,8 @@ DUELO = {
 BARATOS = {
     "organizador gaveta": "Organizador de gaveta", "luz led sensor": "Luz com sensor", "gancho adesivo": "Ganchos adesivos",
     "escova limpeza": "Escova de limpeza", "pano microfibra": "Panos de microfibra", "organizador cabos": "Organizador de cabos",
-    "porta ovos": "Porta-ovos", "fita led": "Fita de LED", "descascador": "Descascador", "tampa silicone": "Tampas de silicone",
-    "rodo pia": "Rodo de pia", "suporte celular": "Suporte de celular",
+    "porta ovos": "Porta-ovos", "fita led": "Fita de LED", "descascador legumes": "Descascador de legumes", "tampa silicone": "Tampas de silicone",
+    "escorredor talher": "Escorredor de talheres", "suporte celular": "Suporte de celular",
 }
 usados = set()
 
@@ -48,7 +49,9 @@ def buscar(busca, nome, cfg, quantos=1, teto=150):
     palavras, saida = busca.split(), []
     bons = [p for p in bot.buscar_shopee(busca) or []
             if bot.passa_no_filtro(p, cfg) and bot.numero(p["priceMin"]) <= teto and p["itemId"] not in usados
-            and all(re.search(rf"\b{w[:6]}", simples(p["productName"])[:55]) for w in palavras)]
+            and all(re.search(rf"\b{w[:6]}", simples(p["productName"])[:55]) for w in palavras)
+            # a palavra principal logo no começo, para não pegar "alicate ... descascador"
+            and simples(p["productName"])[:32].find(palavras[0][:6]) in range(25)]
     for p in sorted(bons, key=lambda p: -bot.numero(p["sales"]))[:12]:
         if len(saida) == quantos:
             break
@@ -309,13 +312,16 @@ def montar(args):
 
 def planejar(cfg):
     planos = []
+    so_carrinho = os.environ.get("MODELO") == "carrinho"
     for chave, grupo, titulo in (("cozinha", COZINHA, "3 achadinhos pra cozinha"), ("banheiro", BANHEIRO, "3 achadinhos pro banheiro")):
+        if so_carrinho:
+            break
         print(titulo)
         ps = sorted(varios(grupo, cfg, 3), key=lambda p: p["vendas"])
         if len(ps) == 3:
             planos.append({"modelo": "top3", "arquivo": f"top3-{chave}.mp4", "titulo": titulo, "produtos": ps, "tag": chave,
                            "frase": f"{titulo} 👀 Qual deles você levaria?"})
-    feitos = 0
+    feitos = 2 if so_carrinho else 0
     for busca, nome in random.sample(list(DUELO.items()), len(DUELO)):
         if feitos == 2:
             break
@@ -363,7 +369,10 @@ def criar():
     ofertas = [{k: p[k] for k in chaves} | {"quando": agora} for v in planos for p in v["produtos"]]
     ids = {o["id"] for o in ofertas}
     bot.gravar_json(bot.SITE, (ofertas + [o for o in bot.ler_json(bot.SITE, []) if o["id"] not in ids])[:cfg["ofertas_no_site"]])
-    bot.gravar_json(LISTA, [{"titulo": v["titulo"], "produtos": [[p["nome"], p["preco"], p["link"]] for p in v["produtos"]]} for v in planos])
+    lista = [{"titulo": v["titulo"], "produtos": [[p["nome"], p["preco"], p["link"]] for p in v["produtos"]]} for v in planos]
+    # ao refazer parte dos vídeos, mantém na lista os que já estavam bons
+    novos = {v["titulo"] for v in lista}
+    bot.gravar_json(LISTA, [v for v in bot.ler_json(bot.PASTA / "anterior" / "produtos.json", []) if v["titulo"] not in novos] + lista)
     print(f"{len(planos)} vídeos prontos.")
 
 
@@ -378,8 +387,13 @@ def avisar():
         partes.append("\n".join(linhas))
     partes.append("\n<i>Links de afiliado. Os preços podem mudar a qualquer momento.</i>")
     canal = bot.segredo("TELEGRAM_CANAL")
-    r = bot.telegram("sendMessage", {"chat_id": canal, "parse_mode": "HTML", "text": "\n".join(partes),
-                                     "link_preview_options": {"is_disabled": True}})
+    dados = {"chat_id": canal, "parse_mode": "HTML", "text": "\n".join(partes), "link_preview_options": {"is_disabled": True}}
+    editar = os.environ.get("EDITAR", "").strip()
+    if editar:
+        bot.telegram("editMessageText", {**dados, "message_id": int(editar)})
+        print("Lista fixada corrigida.")
+        return
+    r = bot.telegram("sendMessage", dados)
     bot.telegram("pinChatMessage", {"chat_id": canal, "message_id": r["result"]["message_id"], "disable_notification": True})
     print("Lista publicada e fixada no canal.")
 
