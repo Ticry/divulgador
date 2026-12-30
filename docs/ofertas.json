@@ -1,5 +1,93 @@
 [
  {
+  "id": "shopee:23099658391",
+  "loja": "Shopee",
+  "titulo": "2 ou 4 Ganchos adesivos para varão de cortina que não precisa furar suporte de parede",
+  "preco": 7.99,
+  "desconto": 70,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/AUwlNOpKbg",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-ms4e8xuwkhza09",
+  "quando": "2026-12-30T18:49-03:00"
+ },
+ {
+  "id": "shopee:18498287249",
+  "loja": "Shopee",
+  "titulo": "Kit 6 Tampas Panela Silicone Universal Reutilizável Elástica",
+  "preco": 10.0,
+  "desconto": 67,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/6VQcc7beyf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mazkrlpqx573af",
+  "quando": "2026-12-30T18:49-03:00"
+ },
+ {
+  "id": "shopee:58260404789",
+  "loja": "Shopee",
+  "titulo": "Kit 3 Descascadores Inox Legumes Frutas Escama Peixe Queijo",
+  "preco": 13.87,
+  "desconto": 60,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/1D8s8o0u1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mrhorkpl84xw4d",
+  "quando": "2026-12-30T18:49-03:00"
+ },
+ {
+  "id": "shopee:18199529292",
+  "loja": "Shopee",
+  "titulo": "BUBA Luminária Led Luz Noturna com Sensor Automático Quarto Bebê 13144",
+  "preco": 17.99,
+  "desconto": 70,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9ARNn1AK0n",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy6-m0ugo6pi0ertde",
+  "quando": "2026-12-30T18:49-03:00"
+ },
+ {
+  "id": "shopee:52607420187",
+  "loja": "Shopee",
+  "titulo": "Escova de Limpeza Multifuncional Flexível Para Garrafas Mamadeiras Liquidificador De Silicone",
+  "preco": 11.9,
+  "desconto": 54,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/2Lb3eTDWLV",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mpnppwqseqypd8",
+  "quando": "2026-12-30T18:49-03:00"
+ },
+ {
+  "id": "shopee:23093042767",
+  "loja": "Shopee",
+  "titulo": "Necessaire organizadora bolsa portatil celular cabos fios  armanazamento",
+  "preco": 16.99,
+  "desconto": 51,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/7pw0CWyC6y",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvg5znmyvej5ea",
+  "quando": "2026-12-30T18:49-03:00"
+ },
+ {
+  "id": "shopee:51357135187",
+  "loja": "Shopee",
+  "titulo": "Pano de Chão Microfibra 60x80cm Super Absorvente Não Solta Fiapos Seca Rápido KIT COM 3, 5 E 10!",
+  "preco": 28.9,
+  "desconto": 44,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/5AvF1dzUDm",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-msoxkbd2c9ae53",
+  "quando": "2026-12-30T18:49-03:00"
+ },
+ {
+  "id": "shopee:19797315956",
+  "loja": "Shopee",
+  "titulo": "Escorredor Louça Secador Porta Talheres Não Enferruja Preto",
+  "preco": 41.99,
+  "desconto": 39,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/4LM82XrtCk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mqq6iqycyha9f5",
+  "quando": "2026-12-30T18:49-03:00"
+ },
+ {
   "id": "shopee:58211756154",
   "loja": "Shopee",
   "titulo": "Escova Lava Louças com Dispenser de Detergente Integrado para Panelas, Pratos e Cozinha",
@@ -121,39 +209,6 @@
   "quando": "2026-12-30T18:43-03:00"
  },
  {
-  "id": "shopee:52607420187",
-  "loja": "Shopee",
-  "titulo": "Escova de Limpeza Multifuncional Flexível Para Garrafas Mamadeiras Liquidificador De Silicone",
-  "preco": 11.9,
-  "desconto": 54,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/2Lb3eTDWLV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mpnppwqseqypd8",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:51357135187",
-  "loja": "Shopee",
-  "titulo": "Pano de Chão Microfibra 60x80cm Super Absorvente Não Solta Fiapos Seca Rápido KIT COM 3, 5 E 10!",
-  "preco": 28.9,
-  "desconto": 44,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5AvF1dzUDm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-msoxkbd2c9ae53",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:18498287249",
-  "loja": "Shopee",
-  "titulo": "Kit 6 Tampas Panela Silicone Universal Reutilizável Elástica",
-  "preco": 10.0,
-  "desconto": 67,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/6VQcc7beyf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mazkrlpqx573af",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
   "id": "shopee:52809373757",
   "loja": "Shopee",
   "titulo": "Porta Ovos Organizador de Geladeira Suporte Dispenser Rolante 4 Andares Plástico Branco",
@@ -162,17 +217,6 @@
   "cupom": "",
   "link": "https://s.shopee.com.br/8fV5ht30hO",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwzvncgttjb588",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:23093042767",
-  "loja": "Shopee",
-  "titulo": "Necessaire organizadora bolsa portatil celular cabos fios  armanazamento",
-  "preco": 16.99,
-  "desconto": 51,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7pw0CWyC6y",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvg5znmyvej5ea",
   "quando": "2026-12-30T18:43-03:00"
  },
  {
@@ -614,49 +658,5 @@
   "link": "https://s.shopee.com.br/4qIN6uvD28",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mukm7kxuwbgg35",
   "quando": "2026-12-29T19:52-03:00"
- },
- {
-  "id": "shopee:24823630470",
-  "loja": "Shopee",
-  "titulo": "Óculos De Sol Retangulares Retrô Sem Aro – Design Vintage Unissex Para Festivais De Moda E Música De Rua",
-  "preco": 16.35,
-  "desconto": 38,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5VY3rtitPO",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823of-mp4mkbkbx62qd9",
-  "quando": "2026-12-29T19:19-03:00"
- },
- {
-  "id": "shopee:58207104860",
-  "loja": "Shopee",
-  "titulo": "Cafeteira Italiana Inox Espresso Maker fogão Gás ou Indução",
-  "preco": 35.85,
-  "desconto": 53,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/6Ankf775Xf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mly6z4jgoz5z74",
-  "quando": "2026-12-29T19:19-03:00"
- },
- {
-  "id": "shopee:58203484210",
-  "loja": "Shopee",
-  "titulo": "Estante  Prateleira Organizadora de Plástico Modular Multiuso para Cozinha e Quarto Promoção",
-  "preco": 40.49,
-  "desconto": 43,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7VJ81aHRZa",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262c-mjkptllfu9s4ae",
-  "quando": "2026-12-29T18:47-03:00"
- },
- {
-  "id": "shopee:22994531665",
-  "loja": "Shopee",
-  "titulo": "Cozedor Elétrico Multifuncional De Ovo Milho A Vapor De Leite Rápido De Tripla Camada ENVIO IMEDIATO",
-  "preco": 29.99,
-  "desconto": 70,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5frU1xuPTw",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259h-mfvpqzib40sr64",
-  "quando": "2026-12-29T18:47-03:00"
  }
 ]
