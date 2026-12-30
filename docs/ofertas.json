@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22293575369",
+  "loja": "Shopee",
+  "titulo": "Mascara De Cilios Melu Ruby Rose Rimel Peel Off Alta Fixação-14.5g",
+  "preco": 11.99,
+  "desconto": 70,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/2gDuByEPDc",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m36oq3afyevv79",
+  "quando": "2026-12-30T20:52-03:00"
+ },
+ {
+  "id": "shopee:23298856362",
+  "loja": "Shopee",
+  "titulo": "Copo Treinamento 240ml Antivazamento + Colher Silicone",
+  "preco": 21.71,
+  "desconto": 64,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/1LiWFsc9PS",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mwj91iw2ji0zc0",
+  "quando": "2026-12-30T20:52-03:00"
+ },
+ {
   "id": "shopee:58264273644",
   "loja": "Shopee",
   "titulo": "Gaabor Aspirador de Pó 2 em 1 18000Pa Forte Sucção CW-18M02A",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/60UKgqz8Cx",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mpruwp9ymwhuc4",
   "quando": "2026-12-29T22:44-03:00"
- },
- {
-  "id": "shopee:22299698116",
-  "loja": "Shopee",
-  "titulo": "Luminária LED de Mesa Recarregável Touch Sem Fio 3 Tons de Luz Regulável USB Tipo-C",
-  "preco": 44.99,
-  "desconto": 53,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/1gLLSEvZcA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-ms9zkbmsor9g3d",
-  "quando": "2026-12-29T21:36-03:00"
- },
- {
-  "id": "shopee:22994782615",
-  "loja": "Shopee",
-  "titulo": "Kit Serra Adaptador De Serra Tico-Tico Elétrica Para Furadeira e Parafusadeira,Ferramenta de Corte p/Madeira",
-  "preco": 28.99,
-  "desconto": 52,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/9V4CmcesH0",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261n-mj850rne85j7df",
-  "quando": "2026-12-29T21:36-03:00"
  }
 ]
