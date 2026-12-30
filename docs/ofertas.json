@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22497569926",
+  "loja": "Shopee",
+  "titulo": "Aspirador De Pó Usb Portátil Completo Linha Premium Carro E Casa 2000mAh",
+  "preco": 24.99,
+  "desconto": 58,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/qmFiZbZ5I",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4b-lvsywtugxlksf9",
+  "quando": "2026-12-30T16:30-03:00"
+ },
+ {
+  "id": "shopee:22199283580",
+  "loja": "Shopee",
+  "titulo": "Conjunto Infantil Bebê Menino Camiseta + Bermuda Moletom Verão",
+  "preco": 41.68,
+  "desconto": 39,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/4B2hgggOcn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mwj1tt3wqk1ta3",
+  "quando": "2026-12-30T16:30-03:00"
+ },
+ {
   "id": "shopee:18998115361",
   "loja": "Shopee",
   "titulo": "12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/4fywFktyck",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mof6fdur5z43ac",
   "quando": "2026-12-29T09:57-03:00"
- },
- {
-  "id": "shopee:23794938691",
-  "loja": "Shopee",
-  "titulo": "Mini Mop Dobrável de PVA para Mesa e Uso Interno com Esponja Absorvente para Limpeza Úmida e Seca",
-  "preco": 15.99,
-  "desconto": 20,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/6VQZjArk9i",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820on-mnekgkzm0ow47b",
-  "quando": "2026-12-29T09:57-03:00"
- },
- {
-  "id": "shopee:58270836956",
-  "loja": "Shopee",
-  "titulo": "Lanterna Tática Militar 3 em 1 LED T9 Super Potente Recarregável USB Longo Alcance Ressistente a Água",
-  "preco": 24.5,
-  "desconto": 41,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/70Mr1zLq4R",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-muhvl49rf4lcd0",
-  "quando": "2026-12-29T09:56-03:00"
  }
 ]
