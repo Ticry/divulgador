@@ -3,8 +3,13 @@ name: Criar vídeos
 on:
   workflow_dispatch:
     inputs:
+      modelo:
+        description: "Modelo dos vídeos"
+        type: choice
+        options: [novos, classicos]
+        default: novos
       quantos:
-        description: "Quantos vídeos"
+        description: "Quantos vídeos (só no classicos)"
         default: "10"
 
 permissions:
@@ -28,7 +33,9 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           QUANTOS: ${{ inputs.quantos }}
-        run: /usr/bin/python3 videos.py
+          MODELO: ${{ inputs.modelo }}
+        run: |
+          if [ "$MODELO" = classicos ]; then /usr/bin/python3 videos.py; else /usr/bin/python3 modelos.py; fi
       - name: Publicar para baixar
         env:
           GH_TOKEN: ${{ github.token }}
@@ -38,7 +45,13 @@ jobs:
         run: |
           git config user.name "divulgador"
           git config user.email "divulgador@users.noreply.github.com"
-          git add fila.json docs/ofertas.json
+          for f in fila.json docs/ofertas.json; do [ -f "$f" ] && git add "$f"; done
           git commit -m "Produtos dos vídeos"
           git pull --rebase
           git push
+      - name: Fixar a lista no canal
+        if: inputs.modelo == 'novos'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+        run: /usr/bin/python3 modelos.py --avisar
