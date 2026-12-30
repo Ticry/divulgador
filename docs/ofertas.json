@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:23193653582",
+  "loja": "Shopee",
+  "titulo": "Kit mine Lanternas 5 lanternas iluminação noturna led portatil",
+  "preco": 13.59,
+  "desconto": 48,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/BWZ1LzM0b",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82591-muyogtj4lrt06f",
+  "quando": "2026-12-30T17:57-03:00"
+ },
+ {
+  "id": "shopee:20398530036",
+  "loja": "Shopee",
+  "titulo": "1/2/3 Pcs Prendedor De Cortina Magnética Organizador Enfeite A Pronta Entrega",
+  "preco": 9.9,
+  "desconto": 46,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/40jGJB6kGl",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258t-mvmtt13whssq6a",
+  "quando": "2026-12-30T17:57-03:00"
+ },
+ {
   "id": "shopee:24293312600",
   "loja": "Shopee",
   "titulo": "10000mAh/5000mAH/3000mAh Carregador portátil indução iPhone MagSafe bateria sem fio carregando",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/80FOKLUtXR",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdym-mbqkm4iv5zhxcf",
   "quando": "2026-12-29T11:31-03:00"
- },
- {
-  "id": "shopee:52809373757",
-  "loja": "Shopee",
-  "titulo": "Porta Ovos Organizador de Geladeira Suporte Dispenser Rolante 4 Andares Plástico Branco",
-  "preco": 13.9,
-  "desconto": 30,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/AKdIIEUI4W",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwzvncgttjb588",
-  "quando": "2026-12-29T11:31-03:00"
- },
- {
-  "id": "shopee:11518320071",
-  "loja": "Shopee",
-  "titulo": "Rádio Retrô Vintage  Portátil A Pilha E Tomada Am Fm Sw Pendrive Com Sd Usb",
-  "preco": 69.96,
-  "desconto": 30,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5VY3J1tsmH",
-  "imagem": "https://cf.shopee.com.br/file/5668b40336453e4167b4a69645a40c6e",
-  "quando": "2026-12-29T10:51-03:00"
  }
 ]
