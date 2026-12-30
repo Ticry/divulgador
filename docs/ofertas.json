@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22198813710",
+  "loja": "Shopee",
+  "titulo": "Kit Parafusadeira Elétrica/Furadeira 48 Peças À Bateria Sem Fio Carregador Usb Portátil Leve",
+  "preco": 39.99,
+  "desconto": 51,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/8KsGpNahGe",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md1js8nzgjr517",
+  "quando": "2026-12-30T19:10-03:00"
+ },
+ {
+  "id": "shopee:58260257154",
+  "loja": "Shopee",
+  "titulo": "Jogo De Bits Magnéticos PH2 6/12/18 Peças Antiderrapante Aço S2 Para Parafusadeira De Impacto",
+  "preco": 15.88,
+  "desconto": 85,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/3BA9yBFX5O",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-monmddf2z8jq92",
+  "quando": "2026-12-30T19:10-03:00"
+ },
+ {
   "id": "shopee:23099658391",
   "loja": "Shopee",
   "titulo": "2 ou 4 Ganchos adesivos para varão de cortina que não precisa furar suporte de parede",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/7Kzi7QqUGw",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mn9wbn308ao1e6",
   "quando": "2026-12-29T20:20-03:00"
- },
- {
-  "id": "shopee:41207120241",
-  "loja": "Shopee",
-  "titulo": "Óculos De Sol Ovais De Armação Pequena De Luxo UV400 Com Estampa De Leopardo Computador",
-  "preco": 10.5,
-  "desconto": 44,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/1D7Jn3pYp",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rav8-macejw4ihfls2d",
-  "quando": "2026-12-29T19:52-03:00"
- },
- {
-  "id": "shopee:22993514822",
-  "loja": "Shopee",
-  "titulo": "Tapete Infantil de Atividades 150 x 120 x 0,6cm Dupla Face Urso Tatame Térmico para Bebe Emborrachado",
-  "preco": 99.9,
-  "desconto": 25,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/4qIN6uvD28",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mukm7kxuwbgg35",
-  "quando": "2026-12-29T19:52-03:00"
  }
 ]
