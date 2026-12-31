@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:23297548342",
+  "loja": "Shopee",
+  "titulo": "Haste Eixo Suporte Adaptador Universal Disco De Corte Desbaste Rebolo Lixa Furadeira Parafusadeira Furo 16 - 20 - 22mm",
+  "preco": 28.97,
+  "desconto": 52,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/7AgI0Knl0G",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcgef84g78jlc0",
+  "quando": "2026-12-30T21:22-03:00"
+ },
+ {
+  "id": "shopee:44467503760",
+  "loja": "Shopee",
+  "titulo": "Regata Alça Fina Fitness Blusa Feminino Liso Poliamida Tank Top Slim Camiseta Academia Verão",
+  "preco": 39.9,
+  "desconto": 43,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/6q3TBg06l0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me8wwjjliw3m30",
+  "quando": "2026-12-30T21:22-03:00"
+ },
+ {
   "id": "shopee:22293575369",
   "loja": "Shopee",
   "titulo": "Mascara De Cilios Melu Ruby Rose Rimel Peel Off Alta Fixação-14.5g",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/5frULd3QbP",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8ouxstala8273",
   "quando": "2026-12-29T23:33-03:00"
- },
- {
-  "id": "shopee:58219543864",
-  "loja": "Shopee",
-  "titulo": "KIT Rede Elástica Aranha para Moto e Capacete + 2 Extensores Elástico Redinha para Bagageiro Gancho",
-  "preco": 16.6,
-  "desconto": 24,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/BWXk8crtr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mtsnogxnaept40",
-  "quando": "2026-12-29T22:44-03:00"
- },
- {
-  "id": "shopee:58212990872",
-  "loja": "Shopee",
-  "titulo": "Cômoda Organizadora Londres 5 Gavetas e 1 Portas - Shark Móveis",
-  "preco": 299.99,
-  "desconto": 25,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/60UKgqz8Cx",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mpruwp9ymwhuc4",
-  "quando": "2026-12-29T22:44-03:00"
  }
 ]
