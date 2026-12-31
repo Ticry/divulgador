@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:58250756075",
+  "loja": "Shopee",
+  "titulo": "Kit Tapete Jogo Passadeira Cozinha Belga Antiderrapante 2 Peças Em Promoção",
+  "preco": 28.9,
+  "desconto": 52,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/qmHJQYLJt",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9eljc1r2112c",
+  "quando": "2026-12-31T20:01-03:00"
+ },
+ {
+  "id": "shopee:58264038982",
+  "loja": "Shopee",
+  "titulo": "Escova Facial Drenagem Linfática Massageador Anti Inchaço Lifting Skincare Rosto Pele Gua Sha Glow\r\n",
+  "preco": 10.0,
+  "desconto": 80,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9Kkpfc6nMn",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257z-mqhxl7ssw0svcb",
+  "quando": "2026-12-31T20:01-03:00"
+ },
+ {
   "id": "shopee:23898540847",
   "loja": "Shopee",
   "titulo": "200Un Lixa de Unha Mini 8cm PARDA Descartável para Manicure Pedicure Estética Salão de Beleza Spá",
@@ -635,28 +657,6 @@
   "cupom": "",
   "link": "https://s.shopee.com.br/3Vn12U3Vlp",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvw06b25r94y9e",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:18899372190",
-  "loja": "Shopee",
-  "titulo": "Suporte Porta Shampoo E Sabonete - De Canto Parede Banheiro - BNVT",
-  "preco": 16.9,
-  "desconto": 58,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7fca07oXBA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzrk19298tcl85",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:12016728643",
-  "loja": "Shopee",
-  "titulo": "Cesto De Roupa Grande 40x70/30x50CM Caixa Cesto Dobrável Para Roupas E Brinquedos Cesto Infantil Casa Caixa Organizado",
-  "preco": 13.99,
-  "desconto": 50,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7VJ8Jk7S3n",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-muyst4850bnk97",
   "quando": "2026-12-30T18:43-03:00"
  }
 ]
