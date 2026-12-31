@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22497584194",
+  "loja": "Shopee",
+  "titulo": "Panelinhas Multiuso Slice Cake Confeitaria Festival Fatias 850ml Derretedeira de Chocolate",
+  "preco": 10.99,
+  "desconto": 30,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/2VuVCdGEzJ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2beor6qtp7a16",
+  "quando": "2026-12-31T18:18-03:00"
+ },
+ {
+  "id": "shopee:13448021155",
+  "loja": "Shopee",
+  "titulo": "Tesoura para cortar cabelo fio a laser e desbastadora para barbeador e cabelereiro - salão",
+  "preco": 17.99,
+  "desconto": 55,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/4qIQCFLCuU",
+  "imagem": "https://cf.shopee.com.br/file/c5e3940504c711ff9a402fc61004d05c",
+  "quando": "2026-12-31T18:18-03:00"
+ },
+ {
   "id": "shopee:19097634743",
   "loja": "Shopee",
   "titulo": "Kit 3 Shampoo World Veterinária Dug's Clorexidina Cães & Gatos - 500 mL",
@@ -635,28 +657,6 @@
   "cupom": "",
   "link": "https://s.shopee.com.br/1LiWSW7IgA",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mvri7crp7pxc36",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:47216975839",
-  "loja": "Shopee",
-  "titulo": "Kit Organizador de Pia Cozinha Suporte Rodo Pano Esponja Bucha Parede Sem Furar Autoadesivo",
-  "preco": 9.09,
-  "desconto": 36,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5AvF1aNEr0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mt07uxy9mhol7d",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:52809373757",
-  "loja": "Shopee",
-  "titulo": "Porta Ovos Organizador de Geladeira Suporte Dispenser Rolante 4 Andares Plástico Branco",
-  "preco": 15.99,
-  "desconto": 20,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/8fV5ht30hO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwzvncgttjb588",
   "quando": "2026-12-30T18:43-03:00"
  }
 ]
