@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:23898540847",
+  "loja": "Shopee",
+  "titulo": "200Un Lixa de Unha Mini 8cm PARDA Descartável para Manicure Pedicure Estética Salão de Beleza Spá",
+  "preco": 10.9,
+  "desconto": 36,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/W9R6uRV6d",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcljyfcffglc4",
+  "quando": "2026-12-31T19:25-03:00"
+ },
+ {
+  "id": "shopee:18599235722",
+  "loja": "Shopee",
+  "titulo": "Rede Elástica Aranha Moto Bagageiro Capacete para Motocicleta Bicicleta bike 35x35",
+  "preco": 17.9,
+  "desconto": 33,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/1LiY6Qp88y",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmxc2xq44lxd41",
+  "quando": "2026-12-31T19:25-03:00"
+ },
+ {
   "id": "shopee:23199169045",
   "loja": "Shopee",
   "titulo": "Mouse Pad Gamer Animes Grande Personalizado Varias Estampas RGB Apoio Exclusivo Confortável Para Escritório e PC 80x30",
@@ -635,28 +657,6 @@
   "cupom": "",
   "link": "https://s.shopee.com.br/7VJ8Jk7S3n",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-muyst4850bnk97",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:23298943553",
-  "loja": "Shopee",
-  "titulo": "Umidificador de Ar + Essências Premium  Vaporizador Premium de Ambiente Essências Difusor De Ar",
-  "preco": 32.9,
-  "desconto": 53,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/AAJs5vzrSH",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mpcie4a4vdvq53",
-  "quando": "2026-12-30T18:43-03:00"
- },
- {
-  "id": "shopee:21449768277",
-  "loja": "Shopee",
-  "titulo": "Mini Umidificador Difusor Aromatizador Egg Portátil Usb Led Aromatizador De Ambiente Purificador De Ar Casa Escritório",
-  "preco": 17.99,
-  "desconto": 52,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/9Kkl6P3292",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825am-mr8dslz05zpd88",
   "quando": "2026-12-30T18:43-03:00"
  }
 ]
