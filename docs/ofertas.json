@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:58205278874",
+  "loja": "Shopee",
+  "titulo": "Adaptador Plug Otg Usb Tipo C Fêmea Para Macho Usb Notebook Celular Tablet OTG Iphone Conector LG",
+  "preco": 9.9,
+  "desconto": 34,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/115h2JqwWL",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mvp7w70fxwxt54",
+  "quando": "2026-12-31T09:21-03:00"
+ },
+ {
+  "id": "shopee:19899245560",
+  "loja": "Shopee",
+  "titulo": "Relógio Infantil Marvel Homem Aranha Capitão America Vingadores Pisca Luz e Sai Musica",
+  "preco": 15.9,
+  "desconto": 77,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/40jIbpBCjf",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd50-lufbl04n81zm7c",
+  "quando": "2026-12-31T09:21-03:00"
+ },
+ {
   "id": "shopee:58265193669",
   "loja": "Shopee",
   "titulo": "Mouse Pad Gamer Textura Preto e Branco, Tapete de Mesa Antiderrapante, Mouse Pad Cor Natural, Tamanho 800×300 mm",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/8KsGIccd3d",
   "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-m6ptozpburtzc6",
   "quando": "2026-12-30T11:13-03:00"
- },
- {
-  "id": "shopee:23393523173",
-  "loja": "Shopee",
-  "titulo": "Parafusadeira Furadeira de Elétrica Sem Fio Impacto 48V Bateria 3 funções Kit Completo Acessórios",
-  "preco": 119.89,
-  "desconto": 43,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5AvESvouG4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjs8puof74zm63",
-  "quando": "2026-12-30T10:17-03:00"
- },
- {
-  "id": "shopee:20599359513",
-  "loja": "Shopee",
-  "titulo": "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de Conta",
-  "preco": 29.98,
-  "desconto": 30,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7fcZRVk7jg",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvf5ayl47m699f",
-  "quando": "2026-12-30T10:17-03:00"
  }
 ]
