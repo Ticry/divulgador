@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:20299321793",
+  "loja": "Shopee",
+  "titulo": "1/2/3 Suporte De Shampoo Preto Organizador Alta qualidade Prateleira De Banheiro Sem Furo Premium-Space Alumínio ES",
+  "preco": 15.8,
+  "desconto": 55,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/4qIPfUewa0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrxudl0bhlvoe7",
+  "quando": "2026-12-31T10:21-03:00"
+ },
+ {
+  "id": "shopee:23898376172",
+  "loja": "Shopee",
+  "titulo": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
+  "preco": 36.9,
+  "desconto": 38,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/6L7DSEmuCA",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
+  "quando": "2026-12-31T10:21-03:00"
+ },
+ {
   "id": "shopee:58205278874",
   "loja": "Shopee",
   "titulo": "Adaptador Plug Otg Usb Tipo C Fêmea Para Macho Usb Notebook Celular Tablet OTG Iphone Conector LG",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/8KsGMAXUal",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mum6ab1hg5c284",
   "quando": "2026-12-30T12:05-03:00"
- },
- {
-  "id": "shopee:58202297715",
-  "loja": "Shopee",
-  "titulo": "Mochila Transversal Masculina - Bolsa de Peito Multifuncional Impermeável",
-  "preco": 29.9,
-  "desconto": 40,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/70MsiBUEtW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mii8ujlunw1ud7",
-  "quando": "2026-12-30T11:13-03:00"
- },
- {
-  "id": "shopee:22398210668",
-  "loja": "Shopee",
-  "titulo": "Bonsai Artificial Realista – Beleza Natural para sua Decoração Modelo Nuvem",
-  "preco": 19.9,
-  "desconto": 80,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/8KsGIccd3d",
-  "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-m6ptozpburtzc6",
-  "quando": "2026-12-30T11:13-03:00"
  }
 ]
