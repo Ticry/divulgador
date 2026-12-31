@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:58258497862",
+  "loja": "Shopee",
+  "titulo": "Mouse Pad Gaming Personalizado Masculino Base Ampla 80x30 Antiderrapante Para Setup Gamer Completo e Uso em Computador\n",
+  "preco": 19.56,
+  "desconto": 51,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/6VQe16Se3G",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvl-mmudxwbyir6072",
+  "quando": "2026-12-31T15:49-03:00"
+ },
+ {
+  "id": "shopee:21497631758",
+  "loja": "Shopee",
+  "titulo": "Compressor Detector de Ar Portatil Recarregavél Com Fio Sem Fio Digital USB Calibrador Pneu de Carro Automóvel",
+  "preco": 49.99,
+  "desconto": 61,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/3BAC2xfjqi",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ml7r9ijjhl3a0a",
+  "quando": "2026-12-31T15:49-03:00"
+ },
+ {
   "id": "shopee:22993196963",
   "loja": "Shopee",
   "titulo": "Capa Case Capinha Anti Impacto Compatível Com Todos iPhone 17 16 15 14 13 12 11 Plus Pro Max X XR XS MAX 6 7 8 Plus AIR",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/40jGJB6kGl",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258t-mvmtt13whssq6a",
   "quando": "2026-12-30T17:57-03:00"
- },
- {
-  "id": "shopee:24293312600",
-  "loja": "Shopee",
-  "titulo": "10000mAh/5000mAH/3000mAh Carregador portátil indução iPhone MagSafe bateria sem fio carregando",
-  "preco": 26.77,
-  "desconto": 41,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/2gDtwvCyva",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv0-miphxrgv629v09",
-  "quando": "2026-12-30T17:13-03:00"
- },
- {
-  "id": "shopee:58205041774",
-  "loja": "Shopee",
-  "titulo": "KIT 4 CALÇA MASCULINA JOGGER ACADEMIA COM STYLO REFLETIVO PROMOÇÃO 2K26",
-  "preco": 79.98,
-  "desconto": 33,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/W9PMvm6Lc",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824h3-mfg7a26no0lp54",
-  "quando": "2026-12-30T17:13-03:00"
  }
 ]
