@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22099043339",
+  "loja": "Shopee",
+  "titulo": "Calça jeans flare feminina básica",
+  "preco": 48.0,
+  "desconto": 40,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/7AgKeyMsbo",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820ly-mwougcgz2tc046",
+  "quando": "2026-12-31T13:33-03:00"
+ },
+ {
+  "id": "shopee:47959407329",
+  "loja": "Shopee",
+  "titulo": "Tapete Higiênico para Cachorro 60x60 Descartável Super Absorvente Não Vaza Fralda Xixi Pet 10 a 100 Unidades",
+  "preco": 19.89,
+  "desconto": 33,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/7VJB3ZmH9y",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwq23c2kdkarf4",
+  "quando": "2026-12-31T13:33-03:00"
+ },
+ {
   "id": "shopee:58208302003",
   "loja": "Shopee",
   "titulo": "Toalha Lenço Umedecido Para Caes E Gatos Pet 1 Pacotes C/ 50",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/4B2hd54svu",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpix8b6921za8",
   "quando": "2026-12-30T15:37-03:00"
- },
- {
-  "id": "shopee:22198885114",
-  "loja": "Shopee",
-  "titulo": "Suporte de cozinha Prateleira Com Rack De Pano  Gancho Organizador Sem Furo Com Adesivo Box ES",
-  "preco": 27.8,
-  "desconto": 35,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/8fV6wadyd9",
-  "imagem": "https://cf.shopee.com.br/file/br-11134211-81zuj-mko49067n7cy5f",
-  "quando": "2026-12-30T14:57-03:00"
- },
- {
-  "id": "shopee:58252979645",
-  "loja": "Shopee",
-  "titulo": "Mochila 60L Multifuncional Impermeável Unissex com USB e Compartimento para Calçados, Ideal para Camping e Viagens",
-  "preco": 171.1,
-  "desconto": 46,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/gSpPsmVFw",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkad6gj7w83kfb",
-  "quando": "2026-12-30T14:57-03:00"
  }
 ]
