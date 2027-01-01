@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:18799245203",
+  "loja": "Shopee",
+  "titulo": "Aparelho De Barbear Depilador km 6558 Recarregável Elétrico 3 Em 1",
+  "preco": 49.99,
+  "desconto": 49,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/3LTe4gtxjN",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mrc2fib0cruu59",
+  "quando": "2027-01-01T19:21-03:00"
+ },
+ {
+  "id": "shopee:22399021350",
+  "loja": "Shopee",
+  "titulo": "Cabo Adaptador Otg Tipo C Para USB Conecta Mouse Teclado Pen Drive - Escolha Seu Kit",
+  "preco": 12.93,
+  "desconto": 23,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/7pw3QxLIh3",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mru713lxird1b3",
+  "quando": "2027-01-01T19:21-03:00"
+ },
+ {
   "id": "shopee:47468310627",
   "loja": "Shopee",
   "titulo": "Jogo Tetris Balance torre do equilibrio 3D 22 cards Estratégia",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/1W1y0oWqKv",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lybmekj9g2vpd0",
   "quando": "2026-12-31T15:04-03:00"
- },
- {
-  "id": "shopee:20998590586",
-  "loja": "Shopee",
-  "titulo": "12 Peças Tampas Panela Silicone Universal Reutilizável Elástica Tampas Silicone Rotundidade",
-  "preco": 21.99,
-  "desconto": 39,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7pw1YQvw9o",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ac-mwnhcjnhsmwxa9",
-  "quando": "2026-12-31T15:04-03:00"
- },
- {
-  "id": "shopee:58210224446",
-  "loja": "Shopee",
-  "titulo": "Caixa De Som Torre Pulse SP518 2000w Bluetooth/Led - Bivolt",
-  "preco": 1049.9,
-  "desconto": 42,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5LEgX6YWoI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mnx6v3u4prlw0e",
-  "quando": "2026-12-31T14:24-03:00"
  }
 ]
