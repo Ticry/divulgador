@@ -1,5 +1,16 @@
 [
  {
+  "id": "shopee:52351419601",
+  "loja": "Shopee",
+  "titulo": "Micro Adaptador OTG Tipo-C/ USB Carga Dados TurboFast  Para Teclados, Mouses, Pendrives, Controles Game",
+  "preco": 9.9,
+  "desconto": 20,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9ph79MDJhr",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh2dwttpdwqsb1",
+  "quando": "2027-01-01T09:20-03:00"
+ },
+ {
   "id": "shopee:22196329724",
   "loja": "Shopee",
   "titulo": "Escova Para Remoção De Pó De Detalhe Curva Do Carro/Ventilador De Ar Automático Fendas/Teclado Escritório Doméstico Ferramenta De Limpeza Macia Interior Com Cobertura",
@@ -646,17 +657,6 @@
   "cupom": "",
   "link": "https://s.shopee.com.br/8KsGpNahGe",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md1js8nzgjr517",
-  "quando": "2026-12-30T19:10-03:00"
- },
- {
-  "id": "shopee:58260257154",
-  "loja": "Shopee",
-  "titulo": "Jogo De Bits Magnéticos PH2 6/12/18 Peças Antiderrapante Aço S2 Para Parafusadeira De Impacto",
-  "preco": 15.88,
-  "desconto": 85,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/3BA9yBFX5O",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-monmddf2z8jq92",
   "quando": "2026-12-30T19:10-03:00"
  }
 ]
