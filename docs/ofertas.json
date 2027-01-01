@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:19098205730",
+  "loja": "Shopee",
+  "titulo": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
+  "preco": 169.0,
+  "desconto": 53,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/3qPuAuUkk4",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
+  "quando": "2027-01-01T11:54-03:00"
+ },
+ {
+  "id": "shopee:56868516878",
+  "loja": "Shopee",
+  "titulo": "1/2/3 Suporte De Shampoo Organizador Alta qualidade Prateleira De Banheiro Sem Furo Premium-Space Alumínio",
+  "preco": 20.9,
+  "desconto": 55,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/2gDwmkrGVN",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwpew64q3uo1e9",
+  "quando": "2027-01-01T11:54-03:00"
+ },
+ {
   "id": "shopee:58269162736",
   "loja": "Shopee",
   "titulo": "Kit 5, 10,15 ou 20 Metros Perfil Sobrepor/ Embutir Alumínio Slim Para Fita Led Parede, Teto e Gesso",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/2gDuByEPDc",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m36oq3afyevv79",
   "quando": "2026-12-30T20:52-03:00"
- },
- {
-  "id": "shopee:23298856362",
-  "loja": "Shopee",
-  "titulo": "Copo Treinamento 240ml Antivazamento + Colher Silicone",
-  "preco": 21.71,
-  "desconto": 64,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/1LiWFsc9PS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mwj91iw2ji0zc0",
-  "quando": "2026-12-30T20:52-03:00"
- },
- {
-  "id": "shopee:58264273644",
-  "loja": "Shopee",
-  "titulo": "Gaabor Aspirador de Pó 2 em 1 18000Pa Forte Sucção CW-18M02A",
-  "preco": 189.0,
-  "desconto": 62,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/9ph4gtLg2q",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mwzisehx94ht49",
-  "quando": "2026-12-30T20:20-03:00"
  }
 ]
