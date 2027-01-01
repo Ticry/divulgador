@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:58205320938",
+  "loja": "Shopee",
+  "titulo": "Kit 3 T-Shirt Algodão 30.1 Comfort Confortavel Estilosa Baby Look Casual Básica Urbana",
+  "preco": 49.98,
+  "desconto": 44,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/AKdMmkfKln",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zup-mksih9pltgxsed",
+  "quando": "2026-12-31T22:52-03:00"
+ },
+ {
+  "id": "shopee:58260289505",
+  "loja": "Shopee",
+  "titulo": "Capacete Moto Aberto Race Tech Play Preto Fosco Urbano Ventilado Original Novo Feminino Masculino",
+  "preco": 239.2,
+  "desconto": 20,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/1qeovZVivf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lt-mtsfpvlda41vb5",
+  "quando": "2026-12-31T22:52-03:00"
+ },
+ {
   "id": "shopee:23094872785",
   "loja": "Shopee",
   "titulo": "Mochila Notebook  Masculina Impermeável  Capacidade Escolar Trabalho Faculdade",
@@ -635,28 +657,6 @@
   "cupom": "",
   "link": "https://s.shopee.com.br/9ARNn1AK0n",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy6-m0ugo6pi0ertde",
-  "quando": "2026-12-30T18:49-03:00"
- },
- {
-  "id": "shopee:52607420187",
-  "loja": "Shopee",
-  "titulo": "Escova de Limpeza Multifuncional Flexível Para Garrafas Mamadeiras Liquidificador De Silicone",
-  "preco": 11.9,
-  "desconto": 54,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/2Lb3eTDWLV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mpnppwqseqypd8",
-  "quando": "2026-12-30T18:49-03:00"
- },
- {
-  "id": "shopee:23093042767",
-  "loja": "Shopee",
-  "titulo": "Necessaire organizadora bolsa portatil celular cabos fios  armanazamento",
-  "preco": 16.99,
-  "desconto": 51,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7pw0CWyC6y",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvg5znmyvej5ea",
   "quando": "2026-12-30T18:49-03:00"
  }
 ]
