@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:58269162736",
+  "loja": "Shopee",
+  "titulo": "Kit 5, 10,15 ou 20 Metros Perfil Sobrepor/ Embutir Alumínio Slim Para Fita Led Parede, Teto e Gesso",
+  "preco": 59.99,
+  "desconto": 70,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/5LEhuhtVcb",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mtnwxln902yq8e",
+  "quando": "2027-01-01T11:11-03:00"
+ },
+ {
+  "id": "shopee:58267322078",
+  "loja": "Shopee",
+  "titulo": "Adaptador USB Tipo C OTG 3.0 USB-C para USB 3.0 Celular Pen Drive Mouse Teclado Alta Velocidade",
+  "preco": 12.78,
+  "desconto": 29,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/20yFwZ6bQB",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-msykf9wx21acf7",
+  "quando": "2027-01-01T11:11-03:00"
+ },
+ {
   "id": "shopee:22897562777",
   "loja": "Shopee",
   "titulo": "KIT 03 Formas de Silicone Quadrada Antiaderente Assadeira Air Fryer Forno Forma para Fritadeira Elétrica c Alça QUADRADA",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/9ph4gtLg2q",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mwzisehx94ht49",
   "quando": "2026-12-30T20:20-03:00"
- },
- {
-  "id": "shopee:22598544943",
-  "loja": "Shopee",
-  "titulo": "Perfume Feminino ÁRABES Sabah 100ML Eau de Parfum Edp",
-  "preco": 149.0,
-  "desconto": 39,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/W9NYFaez8",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
-  "quando": "2026-12-30T20:19-03:00"
- },
- {
-  "id": "shopee:46619030122",
-  "loja": "Shopee",
-  "titulo": "H'MASTON SN01 Fone Gamer Bluetooth Fone Gamer Com Microfone Headset Gamer Sem Fio Fone De Ouvido Headset Bateria 18h",
-  "preco": 68.99,
-  "desconto": 54,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/2VuTv37NVK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mwgjru8k0yrld3",
-  "quando": "2026-12-30T19:45-03:00"
  }
 ]
