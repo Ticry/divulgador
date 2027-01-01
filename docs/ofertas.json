@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:47468310627",
+  "loja": "Shopee",
+  "titulo": "Jogo Tetris Balance torre do equilibrio 3D 22 cards Estratégia",
+  "preco": 40.9,
+  "desconto": 49,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/1W1zrGqZtI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mtfmjcdpiw3n42",
+  "quando": "2027-01-01T18:51-03:00"
+ },
+ {
+  "id": "shopee:22798801166",
+  "loja": "Shopee",
+  "titulo": "Kit 4 ou 6 Jogos Americanos Redondos para Mesa ，Sousplat 38cm ， Tapete De Mesa（Elegante Impermeável）",
+  "preco": 24.99,
+  "desconto": 35,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/gSsriTtR7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md6zruuu1u0i3f",
+  "quando": "2027-01-01T18:51-03:00"
+ },
+ {
   "id": "shopee:52307818664",
   "loja": "Shopee",
   "titulo": "LILYCUTE 7ml Branco Luar Gato Gel Magnético Unha Polonês Brilhante Verniz Da Arte Do Prego UV LED Embeber Suprimentos Ma",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/5LEgX6YWoI",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mnx6v3u4prlw0e",
   "quando": "2026-12-31T14:24-03:00"
- },
- {
-  "id": "shopee:58267397576",
-  "loja": "Shopee",
-  "titulo": "Suporte para CPU com Rodízios 360° – Ajustável de 24 a 28cm, Suporta até 20kg Elevado 9,5cm do Chão",
-  "preco": 65.99,
-  "desconto": 53,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7pw1VgcXr6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-msma9zoszy84f5",
-  "quando": "2026-12-31T14:24-03:00"
- },
- {
-  "id": "shopee:22099043339",
-  "loja": "Shopee",
-  "titulo": "Calça jeans flare feminina básica",
-  "preco": 48.0,
-  "desconto": 40,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7AgKeyMsbo",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820ly-mwougcgz2tc046",
-  "quando": "2026-12-31T13:33-03:00"
  }
 ]
