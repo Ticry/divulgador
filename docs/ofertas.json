@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22299154733",
+  "loja": "Shopee",
+  "titulo": "INOVA Caixa de Som Bluetooth Portátil – Bateria de 1200mAh - Potente 10W + Design Compacto",
+  "preco": 149.99,
+  "desconto": 25,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/2BHgNEkpSk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgc3xfxpjm68de",
+  "quando": "2027-01-01T14:40-03:00"
+ },
+ {
+  "id": "shopee:23593839594",
+  "loja": "Shopee",
+  "titulo": "tênis coração feminino adulto.",
+  "preco": 26.0,
+  "desconto": 35,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/5AvHwjzjHY",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ldnfcy8soydc",
+  "quando": "2027-01-01T14:39-03:00"
+ },
+ {
   "id": "shopee:22899043886",
   "loja": "Shopee",
   "titulo": "Kit 05/09 Cadernos GRANDE Brochura 96 Folhas – Material Escolar - Volta às Aulas - BROCHURAO -",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/1BP7BhkZT8",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mr8k1tgwzy87ad",
   "quando": "2026-12-31T08:38-03:00"
- },
- {
-  "id": "shopee:58208973330",
-  "loja": "Shopee",
-  "titulo": "Tênis LNYZ PowerFit Feminino Academia Super Confortável Leve Respirável Caminhada e Uso Diário",
-  "preco": 79.9,
-  "desconto": 47,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/3Vn1xxuAFh",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mn3bpg2xowlgdf",
-  "quando": "2026-12-31T08:38-03:00"
- },
- {
-  "id": "shopee:42634393020",
-  "loja": "Shopee",
-  "titulo": "BORN PRETTY 10ml Fluxo Luz Gato Branco Magnético Unha Polonês Gel Ultra Brilho Soak Off UV Espelho Vidro Ímã Verniz",
-  "preco": 9.99,
-  "desconto": 90,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/6fk37JLzDg",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reop-m2afolup9hkzf8",
-  "quando": "2026-12-30T23:18-03:00"
  }
 ]
