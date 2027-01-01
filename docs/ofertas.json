@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:49457977768",
+  "loja": "Shopee",
+  "titulo": "Shampoo Good Horse Vitamina A Crescimento 700ml Profissional",
+  "preco": 14.26,
+  "desconto": 46,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/Lq2ZYNZcW",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262v-mmg2ydnv7nybd7",
+  "quando": "2027-01-01T20:24-03:00"
+ },
+ {
+  "id": "shopee:22398225925",
+  "loja": "Shopee",
+  "titulo": "Kit 2/3 Pijamas Amamentação Americano baby doll Cirúrgico com botões em Malha",
+  "preco": 49.99,
+  "desconto": 50,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/70MwVnbiK6",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mwk3i9dp9p1da7",
+  "quando": "2027-01-01T20:24-03:00"
+ },
+ {
   "id": "shopee:22894852830",
   "loja": "Shopee",
   "titulo": "Estante de Ferro Estante Reforçada Aço Reforçado 3/4/5/6 Andares 300kg Reforçado Organizadora para Casa e Garagem",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/4qIQ4mJ7CX",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820oj-mnh6icz0wt8m3e",
   "quando": "2026-12-31T16:29-03:00"
- },
- {
-  "id": "shopee:22295054092",
-  "loja": "Shopee",
-  "titulo": "Extensão Elétrica 20A 3 Tomadas Preta Bivolt 110 / 220 V Para Airfryer Micro-ondas Secador 1M 2M 3 Metros",
-  "preco": 26.98,
-  "desconto": 44,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/A00WEFmeQ7",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mpi85szraozm11",
-  "quando": "2026-12-31T16:29-03:00"
- },
- {
-  "id": "shopee:58258497862",
-  "loja": "Shopee",
-  "titulo": "Mouse Pad Gaming Personalizado Masculino Base Ampla 80x30 Antiderrapante Para Setup Gamer Completo e Uso em Computador\n",
-  "preco": 19.56,
-  "desconto": 51,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/6VQe16Se3G",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvl-mmudxwbyir6072",
-  "quando": "2026-12-31T15:49-03:00"
  }
 ]
