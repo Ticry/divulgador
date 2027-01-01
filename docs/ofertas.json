@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22498328593",
+  "loja": "Shopee",
+  "titulo": "Kit Peitoral + 120cm Guia para Cachorro Porte Cães e Gatos Ajustável Confortável Malha Respirável Passeio Pet",
+  "preco": 19.59,
+  "desconto": 33,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/7VJD8z5b2I",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mv7aht2u9k3l38",
+  "quando": "2027-01-01T20:57-03:00"
+ },
+ {
+  "id": "shopee:58255061423",
+  "loja": "Shopee",
+  "titulo": "Expositor para 50 carrinhos Prateleira Brinquedos Coleção Miniaturas Carros Organizador",
+  "preco": 27.85,
+  "desconto": 49,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/W9So7EiMN",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mr8pgwybwr2f66",
+  "quando": "2027-01-01T20:57-03:00"
+ },
+ {
   "id": "shopee:49457977768",
   "loja": "Shopee",
   "titulo": "Shampoo Good Horse Vitamina A Crescimento 700ml Profissional",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/60UNVSm30N",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mwc5gjd4jn5uac",
   "quando": "2026-12-31T17:06-03:00"
- },
- {
-  "id": "shopee:58254977142",
-  "loja": "Shopee",
-  "titulo": "Camiseta Feminina Algodão 30.1 Premium Moda Gringa Blusinha Street Fashion Slim Fit Casual",
-  "preco": 21.9,
-  "desconto": 63,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/9ARPHH5C69",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztj-mkjrao3naps256",
-  "quando": "2026-12-31T17:06-03:00"
- },
- {
-  "id": "shopee:58259568016",
-  "loja": "Shopee",
-  "titulo": "Tapete Tatame Dobrável Infantil 120x180cmx6mm Dupla Face Bebê tapete de atividades emborrachado",
-  "preco": 89.89,
-  "desconto": 36,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/4qIQ4mJ7CX",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820oj-mnh6icz0wt8m3e",
-  "quando": "2026-12-31T16:29-03:00"
  }
 ]
