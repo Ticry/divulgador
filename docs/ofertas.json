@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:8269221840",
+  "loja": "Shopee",
+  "titulo": "Anel para Leitura Bibliocanto Leitura Livro Suporte para Livros Apoio",
+  "preco": 5.99,
+  "desconto": 50,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/40jKdZkwc0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820m4-mqx79vku07idb4",
+  "quando": "2027-01-01T15:52-03:00"
+ },
+ {
+  "id": "shopee:58216466145",
+  "loja": "Shopee",
+  "titulo": "Kit 4 Ferramentas de Jardinagem Para Vasos Horta Jardim Plantas Flores Aço Carbono Cabo Madeira kit 4",
+  "preco": 27.57,
+  "desconto": 21,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/8AYtbEDpLu",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-ms1q51emry87e9",
+  "quando": "2027-01-01T15:52-03:00"
+ },
+ {
   "id": "shopee:53052897128",
   "loja": "Shopee",
   "titulo": "2 Pçs Espiral Cabo Enrolador Linha De Dados Fone De Ouvido De Carregamento Protetor Caso Capa",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/4qIPfUewa0",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrxudl0bhlvoe7",
   "quando": "2026-12-31T10:21-03:00"
- },
- {
-  "id": "shopee:23898376172",
-  "loja": "Shopee",
-  "titulo": "Domino Profissional De Osso Premium Pedras Grandes C/Maleta 10Mm Com 28 Peças Fácil de Jogar - SH",
-  "preco": 36.9,
-  "desconto": 38,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/6L7DSEmuCA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8f95w99sky978",
-  "quando": "2026-12-31T10:21-03:00"
- },
- {
-  "id": "shopee:58205278874",
-  "loja": "Shopee",
-  "titulo": "Adaptador Plug Otg Usb Tipo C Fêmea Para Macho Usb Notebook Celular Tablet OTG Iphone Conector LG",
-  "preco": 9.9,
-  "desconto": 34,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/115h2JqwWL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mvp7w70fxwxt54",
-  "quando": "2026-12-31T09:21-03:00"
  }
 ]
