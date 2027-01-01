@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:21297968280",
+  "loja": "Shopee",
+  "titulo": "Smartwatch Original X10 T900 T900 Ultra Série 9 Bússola 45mm Esportivo Fitness Relógio Inteligente Para Android IOS",
+  "preco": 49.9,
+  "desconto": 50,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9Kkr6zPe8C",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1dy5xatz7ky10",
+  "quando": "2027-01-01T17:43-03:00"
+ },
+ {
+  "id": "shopee:43970609737",
+  "loja": "Shopee",
+  "titulo": "Volupia Jogo Para Namorados Jogo de Tabuleiro Verdade e Desafio - Jogo Para Casal C/Cartas e Dados",
+  "preco": 28.55,
+  "desconto": 43,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9V4HJHc8M1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meyiciimu8ec63",
+  "quando": "2027-01-01T17:43-03:00"
+ },
+ {
   "id": "shopee:23995790130",
   "loja": "Shopee",
   "titulo": "2/5/10 Pcs Capa Celular Bolsa Case A Prova D'água Transparente Cor Universal Praia Piscina Viajar Promoção",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/40jIqExeXr",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvh-mmqekf0tyww0de",
   "quando": "2026-12-31T12:51-03:00"
- },
- {
-  "id": "shopee:26044322175",
-  "loja": "Shopee",
-  "titulo": "Uniwity Mouse Sem Fio Recarregável com Bluetooth, RGB e Design Ergonômico – Conforto e Estilo",
-  "preco": 69.99,
-  "desconto": 65,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/Lq0TUtwbF",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mlbqolciatxcb6",
-  "quando": "2026-12-31T12:51-03:00"
- },
- {
-  "id": "shopee:58215825145",
-  "loja": "Shopee",
-  "titulo": "Óleo Vegetal De Rosa Mosqueta 100% Puro Natural Prensado a Frio 30ml",
-  "preco": 11.8,
-  "desconto": 76,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/9ph5jpWDVr",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mrm86g5vp05gc2",
-  "quando": "2026-12-31T12:05-03:00"
  }
 ]
