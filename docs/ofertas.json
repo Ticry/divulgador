@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:23094872785",
+  "loja": "Shopee",
+  "titulo": "Mochila Notebook  Masculina Impermeável  Capacidade Escolar Trabalho Faculdade",
+  "preco": 39.99,
+  "desconto": 60,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/3Vn2q2uuPr",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mlgzs3qs6epxd0",
+  "quando": "2026-12-31T21:45-03:00"
+ },
+ {
+  "id": "shopee:23998316312",
+  "loja": "Shopee",
+  "titulo": "155L/180L/195L Caixa Multifuncional De Armazenamento De Grande Capacidade Para Colchas E Roupas Domésticas",
+  "preco": 22.98,
+  "desconto": 77,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/A00WZywxzA",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mskyp8zm718k5a",
+  "quando": "2026-12-31T21:45-03:00"
+ },
+ {
   "id": "shopee:9181789718",
   "loja": "Shopee",
   "titulo": "Espelho Retrovisor Interno Universal Panorâmico Automotivo Para Carros Com Ponto Cego 300mm",
@@ -635,28 +657,6 @@
   "cupom": "",
   "link": "https://s.shopee.com.br/7pw0CWyC6y",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvg5znmyvej5ea",
-  "quando": "2026-12-30T18:49-03:00"
- },
- {
-  "id": "shopee:51357135187",
-  "loja": "Shopee",
-  "titulo": "Pano de Chão Microfibra 60x80cm Super Absorvente Não Solta Fiapos Seca Rápido KIT COM 3, 5 E 10!",
-  "preco": 28.9,
-  "desconto": 44,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5AvF1dzUDm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-msoxkbd2c9ae53",
-  "quando": "2026-12-30T18:49-03:00"
- },
- {
-  "id": "shopee:19797315956",
-  "loja": "Shopee",
-  "titulo": "Escorredor Louça Secador Porta Talheres Não Enferruja Preto",
-  "preco": 41.99,
-  "desconto": 39,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/4LM82XrtCk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mqq6iqycyha9f5",
   "quando": "2026-12-30T18:49-03:00"
  }
 ]
