@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:23995790130",
+  "loja": "Shopee",
+  "titulo": "2/5/10 Pcs Capa Celular Bolsa Case A Prova D'água Transparente Cor Universal Praia Piscina Viajar Promoção",
+  "preco": 15.99,
+  "desconto": 42,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/AUwoSi27Y5",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-mtbzagotnri807",
+  "quando": "2027-01-01T17:07-03:00"
+ },
+ {
+  "id": "shopee:23193964381",
+  "loja": "Shopee",
+  "titulo": "5 Metro Fita Led 3528 12v Ip20 120 led por metro Alta Luminosidade e Decoração Flexível",
+  "preco": 23.77,
+  "desconto": 45,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/3qPu7wzDez",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9gzyytdvsw23d",
+  "quando": "2027-01-01T17:07-03:00"
+ },
+ {
   "id": "shopee:58252524509",
   "loja": "Shopee",
   "titulo": "Mangueira De Jardim Trançada Tripla-Camada",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/9ph5jpWDVr",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mrm86g5vp05gc2",
   "quando": "2026-12-31T12:05-03:00"
- },
- {
-  "id": "shopee:58202823051",
-  "loja": "Shopee",
-  "titulo": "5 em 1 Depilador Elétrico Feminino Barbeador Aparador de Pelos Corporais Nariz pelos íntimos Rosto",
-  "preco": 59.99,
-  "desconto": 63,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/2gDvCeOIpG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mttauz1d94hu79",
-  "quando": "2026-12-31T12:05-03:00"
- },
- {
-  "id": "shopee:58221671938",
-  "loja": "Shopee",
-  "titulo": "Lanterna Mais Forte Do Mundo Ultra Potente Sitio Fazenda T9 P90 Forte Longo Alcance Recarregável Pesca Camping 63",
-  "preco": 23.9,
-  "desconto": 55,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/7VJAu9kfJf",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259q-muuu7qnez8jkc8",
-  "quando": "2026-12-31T11:16-03:00"
  }
 ]
