@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:27020129745",
+  "loja": "Shopee",
+  "titulo": "XIUSUZAKI Cílios L/LU/M yy 3D 4D 5D 6D W Floração Automática Fox Para Extensão De Cílios",
+  "preco": 13.98,
+  "desconto": 91,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/3Vn5hZnuCy",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m3kb4dj0mhywa3",
+  "quando": "2027-01-02T16:51-03:00"
+ },
+ {
+  "id": "shopee:21097662668",
+  "loja": "Shopee",
+  "titulo": "Tanquinho Libell 14 Kg com Lavagem por Turbilhonamento",
+  "preco": 415.79,
+  "desconto": 31,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/40jLjfVS11",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcds-ltpbk4rjol5f01",
+  "quando": "2027-01-02T16:51-03:00"
+ },
+ {
   "id": "shopee:58211056370",
   "loja": "Shopee",
   "titulo": "Lanterna Refletor De Led 2 Em 1 A Pilha Luminária De Mão E Mesa Com Luz Forte Dupla",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/5AvHwjzjHY",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ldnfcy8soydc",
   "quando": "2027-01-01T14:39-03:00"
- },
- {
-  "id": "shopee:22899043886",
-  "loja": "Shopee",
-  "titulo": "Kit 05/09 Cadernos GRANDE Brochura 96 Folhas – Material Escolar - Volta às Aulas - BROCHURAO -",
-  "preco": 42.5,
-  "desconto": 46,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/3LTdjJElFz",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mx229eh59lvmc5",
-  "quando": "2027-01-01T14:09-03:00"
- },
- {
-  "id": "shopee:23694205380",
-  "loja": "Shopee",
-  "titulo": "​​MEDOOSI Xadrez Magnético de Madeira Portátil Jogo de Tabuleiro Infantil com 30Peças Brinquedo Educativo para Interação",
-  "preco": 52.9,
-  "desconto": 65,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/9ph7TFYPtG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkc6l7ke80sh49",
-  "quando": "2027-01-01T14:09-03:00"
  }
 ]
