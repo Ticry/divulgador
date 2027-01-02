@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22393485784",
+  "loja": "Shopee",
+  "titulo": "Jogo De Frigideira Rotoprint Antiaderente 3 Peças",
+  "preco": 53.9,
+  "desconto": 46,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/A00Z9Ph9Xt",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reqe-m8hum901ty1z01",
+  "quando": "2027-01-02T12:57-03:00"
+ },
+ {
+  "id": "shopee:19499594439",
+  "loja": "Shopee",
+  "titulo": "Arranhador Para Gatos Com Casinha Playground",
+  "preco": 150.4,
+  "desconto": 40,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9fNims9ubg",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5nadx4bfrlxa9",
+  "quando": "2027-01-02T12:57-03:00"
+ },
+ {
   "id": "shopee:23893739154",
   "loja": "Shopee",
   "titulo": "Suporte Capacete Parede Porta Capacete Moto Acessórios Bolsa Sala Quarto Escriório",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/9fNh15eYbM",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvdt-ljhc6amllwce5f",
   "quando": "2027-01-01T10:18-03:00"
- },
- {
-  "id": "shopee:52351419601",
-  "loja": "Shopee",
-  "titulo": "Micro Adaptador OTG Tipo-C/ USB Carga Dados TurboFast  Para Teclados, Mouses, Pendrives, Controles Game",
-  "preco": 9.9,
-  "desconto": 20,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/9ph79MDJhr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh2dwttpdwqsb1",
-  "quando": "2027-01-01T09:20-03:00"
- },
- {
-  "id": "shopee:22196329724",
-  "loja": "Shopee",
-  "titulo": "Escova Para Remoção De Pó De Detalhe Curva Do Carro/Ventilador De Ar Automático Fendas/Teclado Escritório Doméstico Ferramenta De Limpeza Macia Interior Com Cobertura",
-  "preco": 5.99,
-  "desconto": 85,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/6Anojdmroq",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvg8-liwrkcat3nye52",
-  "quando": "2027-01-01T08:36-03:00"
  }
 ]
