@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:23194291017",
+  "loja": "Shopee",
+  "titulo": "Vestido Canelado Midi com Fenda Lateral Algodão e Elastano Casual e Estiloso para o Verão Moda Feminina",
+  "preco": 54.94,
+  "desconto": 45,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/8fVBjA8Fn1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mq2a2dr4mbk0d5",
+  "quando": "2027-01-02T14:55-03:00"
+ },
+ {
+  "id": "shopee:50912826462",
+  "loja": "Shopee",
+  "titulo": "KIT Aspirador Nasal com Estojo + 2 Seringas com Ponta em Silicone BUBA",
+  "preco": 45.99,
+  "desconto": 54,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/30qoyjpkQp",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mradq3hy73lxb6",
+  "quando": "2027-01-02T14:55-03:00"
+ },
+ {
   "id": "shopee:22398814488",
   "loja": "Shopee",
   "titulo": "INOVA Fone De Ouvido Bluetooth 6.0 Toque de Impressão Digital 15H Autonomia ANC Cancelando Ruído",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/7AgMCCM8o8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5b849w0xnpsc1",
   "quando": "2027-01-01T12:40-03:00"
- },
- {
-  "id": "shopee:19098205730",
-  "loja": "Shopee",
-  "titulo": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
-  "preco": 169.0,
-  "desconto": 53,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/3qPuAuUkk4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
-  "quando": "2027-01-01T11:54-03:00"
- },
- {
-  "id": "shopee:56868516878",
-  "loja": "Shopee",
-  "titulo": "1/2/3 Suporte De Shampoo Organizador Alta qualidade Prateleira De Banheiro Sem Furo Premium-Space Alumínio",
-  "preco": 20.9,
-  "desconto": 55,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/2gDwmkrGVN",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwpew64q3uo1e9",
-  "quando": "2027-01-01T11:54-03:00"
  }
 ]
