@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22398814488",
+  "loja": "Shopee",
+  "titulo": "INOVA Fone De Ouvido Bluetooth 6.0 Toque de Impressão Digital 15H Autonomia ANC Cancelando Ruído",
+  "preco": 59.99,
+  "desconto": 75,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/8pobrgA14p",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mwf6s0505csi3a",
+  "quando": "2027-01-02T14:00-03:00"
+ },
+ {
+  "id": "shopee:23793169776",
+  "loja": "Shopee",
+  "titulo": "Bicicleta Infantil Aro 12 Freio Tambor 1 Marcha Cestinha Nathor C/ Rodinha Menina de 90cm a 1m",
+  "preco": 199.9,
+  "desconto": 38,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/2gDyWKpYzZ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lg-mqyemhwtko3o9e",
+  "quando": "2027-01-02T14:00-03:00"
+ },
+ {
   "id": "shopee:58270845055",
   "loja": "Shopee",
   "titulo": "Kit Potes Marmita 500ml Freezer Microondas Transparente Fitness Bpa Free Reutilizável Tampa Hermética Mantimentos",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/2gDwmkrGVN",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwpew64q3uo1e9",
   "quando": "2027-01-01T11:54-03:00"
- },
- {
-  "id": "shopee:58269162736",
-  "loja": "Shopee",
-  "titulo": "Kit 5, 10,15 ou 20 Metros Perfil Sobrepor/ Embutir Alumínio Slim Para Fita Led Parede, Teto e Gesso",
-  "preco": 59.99,
-  "desconto": 70,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5LEhuhtVcb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mtnwxln902yq8e",
-  "quando": "2027-01-01T11:11-03:00"
- },
- {
-  "id": "shopee:58267322078",
-  "loja": "Shopee",
-  "titulo": "Adaptador USB Tipo C OTG 3.0 USB-C para USB 3.0 Celular Pen Drive Mouse Teclado Alta Velocidade",
-  "preco": 12.78,
-  "desconto": 29,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/20yFwZ6bQB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-msykf9wx21acf7",
-  "quando": "2027-01-01T11:11-03:00"
  }
 ]
