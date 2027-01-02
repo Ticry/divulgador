@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:23892729323",
+  "loja": "Shopee",
+  "titulo": "Mini Lanterna Led Portátil Usb Recarregável Bolso Tática Abridor KIT 4 & KIT 3 & KIT 2 & KIT 1",
+  "preco": 11.66,
+  "desconto": 59,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/A00Xjlu0r9",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvs-mcbr3xjggu7m27",
+  "quando": "2027-01-01T22:39-03:00"
+ },
+ {
+  "id": "shopee:58254764131",
+  "loja": "Shopee",
+  "titulo": "Kit 02 Perfumes Masculinos Árabes 100ml",
+  "preco": 35.89,
+  "desconto": 40,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/5qAyyoLXCK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkds4vbr4a9s4e",
+  "quando": "2027-01-01T22:39-03:00"
+ },
+ {
   "id": "shopee:22694410718",
   "loja": "Shopee",
   "titulo": "Carregador Portátil Power Bank Solar 20.000mah Com cabos 5 Em1 LED lanterna",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/2VuVCdGEzJ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2beor6qtp7a16",
   "quando": "2026-12-31T18:18-03:00"
- },
- {
-  "id": "shopee:13448021155",
-  "loja": "Shopee",
-  "titulo": "Tesoura para cortar cabelo fio a laser e desbastadora para barbeador e cabelereiro - salão",
-  "preco": 17.99,
-  "desconto": 55,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/4qIQCFLCuU",
-  "imagem": "https://cf.shopee.com.br/file/c5e3940504c711ff9a402fc61004d05c",
-  "quando": "2026-12-31T18:18-03:00"
- },
- {
-  "id": "shopee:19097634743",
-  "loja": "Shopee",
-  "titulo": "Kit 3 Shampoo World Veterinária Dug's Clorexidina Cães & Gatos - 500 mL",
-  "preco": 45.55,
-  "desconto": 32,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/6L7DwaA5lb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi014tkac5j03",
-  "quando": "2026-12-31T17:43-03:00"
  }
 ]
