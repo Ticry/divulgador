@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:23893739154",
+  "loja": "Shopee",
+  "titulo": "Suporte Capacete Parede Porta Capacete Moto Acessórios Bolsa Sala Quarto Escriório",
+  "preco": 10.92,
+  "desconto": 58,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/1W211nZVhg",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mm33va9upame61",
+  "quando": "2027-01-02T12:27-03:00"
+ },
+ {
+  "id": "shopee:21796927714",
+  "loja": "Shopee",
+  "titulo": "Kit 6 Tampas Panela Silicone Universal Reutilizável Elástica Tampas Silicone Cozinha",
+  "preco": 14.99,
+  "desconto": 24,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9V4IYUj3Yq",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgop6lxw8bzqa5",
+  "quando": "2027-01-02T12:27-03:00"
+ },
+ {
   "id": "shopee:21498105307",
   "loja": "Shopee",
   "titulo": "Estante Industrial Decorativa Madeira Laminada e Metal Organizador Multiuso Para Sala Quarto Escritório Home Office",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/6Anojdmroq",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvg8-liwrkcat3nye52",
   "quando": "2027-01-01T08:36-03:00"
- },
- {
-  "id": "shopee:22194732923",
-  "loja": "Shopee",
-  "titulo": "【Sete pulseiras】 Smartwatch S20 PRO MAX Watch Pro Série 10 Bluetooth Relógio inteligente Cardíaca Monitoramento NFC GPS",
-  "preco": 59.99,
-  "desconto": 65,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/3g6Tl2fGYP",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhvbz0es6l1ec9",
-  "quando": "2027-01-01T08:36-03:00"
- },
- {
-  "id": "shopee:22697354994",
-  "loja": "Shopee",
-  "titulo": "Roçadeira a Gasolina 75cc Profissional 2Tempos Nakasaki Jardim e Agricultura",
-  "preco": 509.0,
-  "desconto": 27,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/A00WhjnJqf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mus76e45b56pa4",
-  "quando": "2026-12-31T23:38-03:00"
  }
 ]
