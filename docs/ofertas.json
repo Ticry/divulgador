@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:21498105307",
+  "loja": "Shopee",
+  "titulo": "Estante Industrial Decorativa Madeira Laminada e Metal Organizador Multiuso Para Sala Quarto Escritório Home Office",
+  "preco": 139.99,
+  "desconto": 65,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/70MxY1ZVLL",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mswmj1fna0hw33",
+  "quando": "2027-01-02T12:00-03:00"
+ },
+ {
+  "id": "shopee:58255413156",
+  "loja": "Shopee",
+  "titulo": "Lâmina Refil Duplo Compatível Barbeador Philips BladeOne Reposição QP14x QP25x QP26x QP27x QP28x QP65x QP66x",
+  "preco": 34.99,
+  "desconto": 56,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9ph8l4F9bn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-ml7272e63dafd0",
+  "quando": "2027-01-02T12:00-03:00"
+ },
+ {
   "id": "shopee:22192873783",
   "loja": "Shopee",
   "titulo": "Relógio Smartwatch W99+ Plus Serie 9 Amoled Chat GPT 45mm Ilha Dinamica GPS Microwear Original",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/A00WhjnJqf",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mus76e45b56pa4",
   "quando": "2026-12-31T23:38-03:00"
- },
- {
-  "id": "shopee:20999381894",
-  "loja": "Shopee",
-  "titulo": "Conjunto 2/3/5/10 Potes 370/640/1040ml Vidro Hermético Mantimentos Marmita Fitness Micro-ondas Freezer Forno Organização",
-  "preco": 19.3,
-  "desconto": 61,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/gSraZs7XK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mpavso8ys2yp67",
-  "quando": "2026-12-31T23:38-03:00"
- },
- {
-  "id": "shopee:58205320938",
-  "loja": "Shopee",
-  "titulo": "Kit 3 T-Shirt Algodão 30.1 Comfort Confortavel Estilosa Baby Look Casual Básica Urbana",
-  "preco": 49.98,
-  "desconto": 44,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/AKdMmkfKln",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zup-mksih9pltgxsed",
-  "quando": "2026-12-31T22:52-03:00"
  }
 ]
