@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:22694410718",
+  "loja": "Shopee",
+  "titulo": "Carregador Portátil Power Bank Solar 20.000mah Com cabos 5 Em1 LED lanterna",
+  "preco": 73.99,
+  "desconto": 51,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/115jRhY9bI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi69wrysnshv7b",
+  "quando": "2027-01-01T21:36-03:00"
+ },
+ {
+  "id": "shopee:23694779205",
+  "loja": "Shopee",
+  "titulo": "Mochila Escolar Infantil Sonic Menino Grande Reforçada Material Escolar",
+  "preco": 39.99,
+  "desconto": 44,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/5frZ0GKmNp",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mrrfn6mjnnyc3c",
+  "quando": "2027-01-01T21:36-03:00"
+ },
+ {
   "id": "shopee:22498328593",
   "loja": "Shopee",
   "titulo": "Kit Peitoral + 120cm Guia para Cachorro Porte Cães e Gatos Ajustável Confortável Malha Respirável Passeio Pet",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/6L7DwaA5lb",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgi014tkac5j03",
   "quando": "2026-12-31T17:43-03:00"
- },
- {
-  "id": "shopee:56705202996",
-  "loja": "Shopee",
-  "titulo": "Organizador de Maquiagem Acrílico GRANDE 360° Giratório Transparente Prateleiras Ajustáveis para penteadeira cosméticos",
-  "preco": 33.97,
-  "desconto": 66,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/AUwmuEKglw",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mw8rbu1lvny8f4",
-  "quando": "2026-12-31T17:43-03:00"
- },
- {
-  "id": "shopee:55359781665",
-  "loja": "Shopee",
-  "titulo": "Kit 2 Saco Lavar Tenis Sapato Maquina Lavar Roupas Protege Nao Danifica Lavagem Sapato Lavanderia",
-  "preco": 34.9,
-  "desconto": 56,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/60UNVSm30N",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mwc5gjd4jn5uac",
-  "quando": "2026-12-31T17:06-03:00"
  }
 ]
