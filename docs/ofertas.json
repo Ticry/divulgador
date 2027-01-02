@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:58266647872",
+  "loja": "Shopee",
+  "titulo": "Fone de Ouvido Bluetooth Y69 PRO Ear Clip Borboleta 5.4 Sem Fio Gamer Baixa Latência Bateria 24H",
+  "preco": 56.6,
+  "desconto": 43,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/1W20A0nDVU",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-ms5ieukbjimdab",
+  "quando": "2027-01-01T23:24-03:00"
+ },
+ {
+  "id": "shopee:58261999569",
+  "loja": "Shopee",
+  "titulo": "Apoiador de Tampa de Panela e Colher AIME Organizador Cozinha Moderno",
+  "preco": 18.99,
+  "desconto": 37,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/6L7FutDhPj",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mp9hrqlgo1za6d",
+  "quando": "2027-01-01T23:24-03:00"
+ },
+ {
   "id": "shopee:23892729323",
   "loja": "Shopee",
   "titulo": "Mini Lanterna Led Portátil Usb Recarregável Bolso Tática Abridor KIT 4 & KIT 3 & KIT 2 & KIT 1",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/1W1y3ulgCi",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgxpekbdwd8g26",
   "quando": "2026-12-31T18:53-03:00"
- },
- {
-  "id": "shopee:46957304505",
-  "loja": "Shopee",
-  "titulo": "Conjunto Feminino Alfaiataria Short e Blusa Peplum Elegante Moda Casual Social Tendência",
-  "preco": 79.5,
-  "desconto": 50,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5AvGdFz0GH",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mmkfoaj1hon8da",
-  "quando": "2026-12-31T18:53-03:00"
- },
- {
-  "id": "shopee:22497584194",
-  "loja": "Shopee",
-  "titulo": "Panelinhas Multiuso Slice Cake Confeitaria Festival Fatias 850ml Derretedeira de Chocolate",
-  "preco": 10.99,
-  "desconto": 30,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/2VuVCdGEzJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2beor6qtp7a16",
-  "quando": "2026-12-31T18:18-03:00"
  }
 ]
