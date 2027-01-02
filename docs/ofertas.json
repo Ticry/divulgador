@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:58270845055",
+  "loja": "Shopee",
+  "titulo": "Kit Potes Marmita 500ml Freezer Microondas Transparente Fitness Bpa Free Reutilizável Tampa Hermética Mantimentos",
+  "preco": 19.0,
+  "desconto": 67,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9V4Icam2zp",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-muhyemaz6m0z47",
+  "quando": "2027-01-02T13:27-03:00"
+ },
+ {
+  "id": "shopee:22298871754",
+  "loja": "Shopee",
+  "titulo": "Tênis Feminino Streetwear Masculino Casual Academia Caminhada Dia a Dia Confortável 34-43 Promoção",
+  "preco": 59.76,
+  "desconto": 54,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/6q3XRgROuM",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mt6my45qxb0ne7",
+  "quando": "2027-01-02T13:27-03:00"
+ },
+ {
   "id": "shopee:22393485784",
   "loja": "Shopee",
   "titulo": "Jogo De Frigideira Rotoprint Antiaderente 3 Peças",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/20yFwZ6bQB",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-msykf9wx21acf7",
   "quando": "2027-01-01T11:11-03:00"
- },
- {
-  "id": "shopee:22897562777",
-  "loja": "Shopee",
-  "titulo": "KIT 03 Formas de Silicone Quadrada Antiaderente Assadeira Air Fryer Forno Forma para Fritadeira Elétrica c Alça QUADRADA",
-  "preco": 20.49,
-  "desconto": 49,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/5qAyS3Enx2",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260x-mlny1rsmaa683b",
-  "quando": "2027-01-01T10:19-03:00"
- },
- {
-  "id": "shopee:23296347064",
-  "loja": "Shopee",
-  "titulo": "Short Doll Americano Pijama de Dormir Curto Americano",
-  "preco": 26.9,
-  "desconto": 46,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/9fNh15eYbM",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvdt-ljhc6amllwce5f",
-  "quando": "2027-01-01T10:18-03:00"
  }
 ]
