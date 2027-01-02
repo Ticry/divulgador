@@ -1,5 +1,27 @@
 [
  {
+  "id": "shopee:21199205245",
+  "loja": "Shopee",
+  "titulo": "Secador De Cabelo Taiff Style Profissional Original 2000W",
+  "preco": 249.99,
+  "desconto": 41,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/9fNiU59sWc",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82608-ml7dpgvbti4j34",
+  "quando": "2027-01-02T08:23-03:00"
+ },
+ {
+  "id": "shopee:23493206906",
+  "loja": "Shopee",
+  "titulo": "Antena Automotiva 6,0dB Rádio De Barbatana De Tubarão Do Carro Sinal FM Para Carros de Teto Curvado",
+  "preco": 26.32,
+  "desconto": 40,
+  "cupom": "",
+  "link": "https://s.shopee.com.br/4qISjBkDG6",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mr3ekxayzchx00",
+  "quando": "2027-01-02T08:23-03:00"
+ },
+ {
   "id": "shopee:58266647872",
   "loja": "Shopee",
   "titulo": "Fone de Ouvido Bluetooth Y69 PRO Ear Clip Borboleta 5.4 Sem Fio Gamer Baixa Latência Bateria 24H",
@@ -636,27 +658,5 @@
   "link": "https://s.shopee.com.br/W9R6uRV6d",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcljyfcffglc4",
   "quando": "2026-12-31T19:25-03:00"
- },
- {
-  "id": "shopee:18599235722",
-  "loja": "Shopee",
-  "titulo": "Rede Elástica Aranha Moto Bagageiro Capacete para Motocicleta Bicicleta bike 35x35",
-  "preco": 17.9,
-  "desconto": 33,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/1LiY6Qp88y",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmxc2xq44lxd41",
-  "quando": "2026-12-31T19:25-03:00"
- },
- {
-  "id": "shopee:23199169045",
-  "loja": "Shopee",
-  "titulo": "Mouse Pad Gamer Animes Grande Personalizado Varias Estampas RGB Apoio Exclusivo Confortável Para Escritório e PC 80x30",
-  "preco": 29.6,
-  "desconto": 26,
-  "cupom": "",
-  "link": "https://s.shopee.com.br/1W1y3ulgCi",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgxpekbdwd8g26",
-  "quando": "2026-12-31T18:53-03:00"
  }
 ]
